@@ -86,7 +86,7 @@ $Strings = @{
         LegacyBackupRemoved = "Removido backup antigo '{0}' de {1}."
         NoOldBackups        = "Nenhum backup antigo encontrado para remover."
         BackupsCleaned      = "Limpeza de backups concluida."
-        BannerTitle         = "  Gerenciador de Tema do Firefox ({0}/{1})"
+        BannerTitle         = "  Gerenciador de Tema do Firefox v{0} ({1}/{2})"
         NoProfileFound      = "Nenhum perfil do Firefox foi encontrado. Abra o Firefox ao menos uma vez antes de rodar este script."
         DetectedProfiles    = "Perfis detectados:"
         StatusInstalled     = "[Tema Instalado]"
@@ -132,7 +132,7 @@ $Strings = @{
         LegacyBackupRemoved = "Removed legacy backup '{0}' from {1}."
         NoOldBackups        = "No old backups found to remove."
         BackupsCleaned      = "Backup cleanup complete."
-        BannerTitle         = "  Firefox Theme Manager ({0}/{1})"
+        BannerTitle         = "  Firefox Theme Manager v{0} ({1}/{2})"
         NoProfileFound      = "No Firefox profile was found. Open Firefox at least once before running this script."
         DetectedProfiles    = "Detected profiles:"
         StatusInstalled     = "[Theme Installed]"
@@ -161,6 +161,7 @@ function Get-Text {
     return $Template
 }
 
+$AppVersion    = "1.0.0"
 $RepoOwner     = "JibsouX"
 $RepoName      = "firefox-proton-anti-nova-theme"
 $ApiUrl        = "https://api.github.com/repos/$RepoOwner/$RepoName"
@@ -632,7 +633,7 @@ function Clear-OldBackups {
 try {
     Clear-Host
     Write-Host "============================================================" -ForegroundColor DarkCyan
-    Write-Host (Get-Text "BannerTitle" @($RepoOwner, $RepoName)) -ForegroundColor Cyan
+    Write-Host (Get-Text "BannerTitle" @($AppVersion, $RepoOwner, $RepoName)) -ForegroundColor Cyan
     Write-Host "============================================================" -ForegroundColor DarkCyan
 
     $Profiles = @(Get-FirefoxProfiles)

@@ -5,7 +5,7 @@
 
 ## Estrutura do Repositório
 
-- `Gerenciar-Tema-Firefox.ps1` — Script principal (PowerShell 5.1+, bilíngue PT/EN).
+- `Firefox-Old-Theme-Manager.ps1` — Script principal (PowerShell 5.1+, bilíngue PT/EN).
 - `Screenshot_20261218201639.png` — Captura de tela exibida no README.
 - `README.md` / `README-EN.md` — Documentação em Português e Inglês.
 - `AGENTS.md` / `AGENTS-EN.md` — Diretrizes para agentes de IA.

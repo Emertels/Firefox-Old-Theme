@@ -45,11 +45,11 @@ Este script automatiza todo o processo no Windows sem exigir edição manual de 
 
 ## 📦 Como Usar
 
-1. Baixe `Gerenciar-Tema-Firefox.ps1` (ou clone este repositório).
+1. Baixe `Firefox-Old-Theme-Manager.ps1` (ou clone este repositório).
 2. Clique com o botão direito no arquivo e selecione **"Executar com o PowerShell"** — ou rode no terminal:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\Gerenciar-Tema-Firefox.ps1
+powershell -ExecutionPolicy Bypass -File .\Firefox-Old-Theme-Manager.ps1
 ```
 
 3. Escolha uma opção no menu:
@@ -64,12 +64,12 @@ Você pode forçar Português ou Inglês por parâmetro ou variável de ambiente
 
 ```powershell
 # Por parâmetro
-.\Gerenciar-Tema-Firefox.ps1 -Lang en
-.\Gerenciar-Tema-Firefox.ps1 -Lang pt
+.\Firefox-Old-Theme-Manager.ps1 -Lang en
+.\Firefox-Old-Theme-Manager.ps1 -Lang pt
 
 # Por variável de ambiente
 $env:FIREFOX_OLD_THEME_LANG = "en"
-.\Gerenciar-Tema-Firefox.ps1
+.\Firefox-Old-Theme-Manager.ps1
 ```
 
 ---

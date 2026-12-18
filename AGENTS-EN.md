@@ -5,7 +5,7 @@
 
 ## Repository Structure
 
-- `Gerenciar-Tema-Firefox.ps1` — Main script (PowerShell 5.1+, bilingual PT/EN).
+- `Firefox-Old-Theme-Manager.ps1` — Main script (PowerShell 5.1+, bilingual PT/EN).
 - `Screenshot_20261218201639.png` — Preview screenshot shown in the README.
 - `README.md` / `README-EN.md` — Portuguese and English documentation.
 - `AGENTS.md` / `AGENTS-EN.md` — Guidelines for AI agents.
