@@ -1,0 +1,6 @@
+# Temporary files
+*.tmp
+*.log
+_proton_theme_backups/
+Thumbs.db
+desktop.ini
